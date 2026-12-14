@@ -139,3 +139,5 @@ See [backend API documentation](./backend/README.md) for all request/response ex
 ## Author
 
 **Kunal Gurav**
+
+Built while learning in the Sheryians Cohort.
